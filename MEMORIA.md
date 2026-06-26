@@ -48,13 +48,26 @@ Este documento registra a memória do projeto, decisões técnicas, escolhas de 
     *   Botão final de encaminhamento dos dados de triagem diretamente para o chat profissional de atendimento.
 *   **Lógica de Efeitos e Acordeão:** Alternâncias dinâmicas e transições suaves do menu mobile, efeitos de cor na barra de navegação ao rolar e expansão de sanfonas de FAQ.
 
+### 5. Otimização de Conversão e Elementos de Resposta Direta (2026-06-26)
+*   **Foco em Dores nas Especialidades:** Os cards de especialidades (Direito Trabalhista, Contratual e Consultoria) foram enriquecidos com listas visuais (bullets com checkmark) destacando as dores mais comuns resolvidas (cálculo de rescisão errado, assédio, vínculo PJ, etc.), conectando imediatamente com as necessidades do usuário.
+*   **Remoção do Diagnóstico Jurídico:** O bloco da ferramenta interativa de diagnóstico (triagem de leads) foi inteiramente removido do layout e seus pontos de acesso no header e footer foram redirecionados para a nova seção informativa, reduzindo a complexidade do site.
+*   **Adição de Seção "Como Funciona":** Nova seção estruturada em 4 passos numerados que esclarecem o fluxo de atendimento da Dra. Vitória, reduzindo a ansiedade do usuário e guiando-o rumo à consulta.
+*   **Banner de CTA Intermediário:** Inserção de uma chamada para ação direta entre a seção de especialidades e a calculadora trabalhista, ampliando as chances de contato de leads menos propensos a usar simuladores.
+*   **Widget Flutuante do WhatsApp:** Implementado botão flutuante persistente no canto inferior direito com animação sutil de pulsação, permitindo contato instantâneo a partir de qualquer ponto da rolagem da página.
+*   **Ajustes de Design System:** Estilos adicionados de forma limpa em `style.css` utilizando as variáveis e gradientes originais do projeto, mantendo a consistência visual Champagne & Bronze.
+
+---
+
+### 6. Atualização Visual Premium e Animação de Carregamento (2026-06-26)
+*   **Segmentação da Logomarca:** Desmembramento em versões transparentes de alta qualidade (`logo_text.png` horizontal para o cabeçalho e `logo_emblem.png` para o monograma) para obter leitura cristalina e aplicação responsiva.
+*   **Transição de Carregamento Inteligente (FLIP Preloader):** Implementação de animação de tela cheia que centraliza o logotipo (em tamanho maior de 300px para maior imponência inicial) e, após o carregamento, desloca-o suavemente com escala para encaixar exatamente na posição final do cabeçalho, desbloqueando a rolagem do site com revelação em cascata.
+*   **Foto do Hero com Fusão em Degradê:** Substituição da escultura central no Hero pela foto profissional da advogada no lado direito, ampliada para `480px` de largura máxima para maior destaque. Aplicação de um degradê suave em CSS (`linear-gradient` com pseudo-elemento) atuando estritamente na borda esquerda, mesclando a imagem de estúdio ao bloco de texto sem atenuar o topo, a direita ou o rodapé da foto.
+*   **Lapidação Visual Premium:** Aplicação de efeito de vidro (glassmorphism) nos selos de OAB/Inscrição e pílulas legais, além de uma borda dourada gradiente brilhante e animada nos cards de atuação ao passar o mouse (hover).
+
 ---
 
 ## 🛠️ Próximos Passos Recomendados
 
-1.  **Carregar Foto de Perfil Real:**
-    *   Inserir o arquivo de imagem real da Dra. Vitória (renomeado para `vitoria.png`) dentro da pasta `assets/`.
-2.  **Ajustar Links de Redes Sociais e Telefones:**
-    *   Substituir nos arquivos `index.html` e `script.js` as marcações de telefone genéricas pelo WhatsApp real de atendimento da profissional.
-3.  **Publicação Web:**
-    *   Efetuar a publicação em plataformas gratuitas/leves de hospedagem estática (Netlify, Vercel ou GitHub Pages).
+1.  **Publicação Web:**
+    *   Efetuar a publicação em plataformas gratuitas/leves de hospedagem estática (Netlify, Vercel ou GitHub Pages) para tornar a página de fácil acesso ao público e a clientes.
+

@@ -16,9 +16,69 @@
     <title>Vitória Cavalcante | Advocacia Trabalhista & Empresarial</title>
     
     <!-- Estilos do Design System -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=2.1">
+
+    <!-- Schema Markup: Advogada (LegalService) para SEO Local -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LegalService",
+        "name": "Vitória Cavalcante Advocacia",
+        "alternateName": "Dra. Vitória Cavalcante dos Santos",
+        "description": "Advocacia trabalhista, contratual e consultoria empresarial preventiva. Especializada na proteção patrimonial de empresas e trabalhadores. OAB/CE 50.924.",
+        "url": "https://vitoriacavalcante.adv.br",
+        "telephone": "+5585998635905",
+        "email": "contato@vitoriacavalcante.adv.br",
+        "founder": {
+            "@type": "Person",
+            "name": "Vitória Cavalcante dos Santos",
+            "honorificSuffix": "Adv.",
+            "jobTitle": "Advogada Trabalhista e Empresarial",
+            "memberOf": {
+                "@type": "Organization",
+                "name": "Ordem dos Advogados do Brasil - Seção Ceará"
+            },
+            "identifier": "OAB/CE 50.924"
+        },
+        "areaServed": {
+            "@type": "State",
+            "name": "Ceará",
+            "addressCountry": "BR"
+        },
+        "serviceType": [
+            "Direito Trabalhista",
+            "Direito Contratual",
+            "Consultoria Empresarial",
+            "Advocacia Preventiva",
+            "Rescisão Trabalhista",
+            "Auditoria Trabalhista"
+        ],
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "telephone": "+5585998635905",
+            "availableLanguage": "Portuguese"
+        },
+        "sameAs": [
+            "https://www.instagram.com/vitoriacavalcante.adv/"
+        ]
+    }
+    </script>
 </head>
 <body>
+
+    <!-- PRELOADER (TELA DE CARREGAMENTO COM TRANSIÇÃO FLIP) -->
+    <div id="preloader">
+        <div class="preloader-content" id="preloader-content">
+            <!-- Anéis pulsantes atrás da logo -->
+            <div class="preloader-ring"></div>
+            <div class="preloader-ring ring-2"></div>
+            <!-- Logo centralizada -->
+            <img src="assets/logo.png" id="preloader-logo" alt="Vitória Cavalcante Advocacia">
+            <!-- Linha decorativa abaixo da logo -->
+            <div class="preloader-line"></div>
+        </div>
+    </div>
 
     <!-- Linhas e Padrões Geométricos de Fundo (Tecnologia e Segurança) -->
     <div class="geo-pattern"></div>
@@ -29,8 +89,7 @@
     <header id="main-header">
         <div class="container nav-wrapper">
             <a href="#" class="logo" id="nav-logo">
-                Vitória<span>Cavalcante</span>
-                <span class="logo-sub">Advocacia</span>
+                <img src="assets/logo_text.png" alt="Vitória Cavalcante Advocacia" class="logo-img" style="opacity: 0;">
             </a>
             
             <nav>
@@ -38,11 +97,11 @@
                     <li><a href="#hero">Início</a></li>
                     <li><a href="#especialidades">Áreas de Atuação</a></li>
                     <li><a href="#calculadora">Calculadora</a></li>
-                    <li><a href="#diagnostico">Diagnóstico</a></li>
+                    <li><a href="#como-funciona">Como Funciona</a></li>
                     <li><a href="#sobre">Sobre</a></li>
                     <li><a href="#faq">Dúvidas</a></li>
                     <li>
-                        <a href="https://wa.me/5585999999999?text=Ol%C3%A1%20Dra.%20Vit%C3%B3ria,%20gostaria%20de%20agendar%20uma%20consulta." 
+                        <a href="https://wa.me/5585998635905?text=Ol%C3%A1%20Dra.%20Vit%C3%B3ria,%20gostaria%20de%20agendar%20uma%20consulta." 
                            target="_blank" 
                            class="btn btn-whatsapp" 
                            id="nav-cta-btn" 
@@ -61,58 +120,97 @@
         </div>
     </header>
 
-    <!-- HERO SECTION -->
+    <!-- HERO SECTION - Fundo de retrato em tela cheia -->
     <section class="hero" id="hero">
-        <div class="container">
+        <!-- Foto da advogada em tela cheia como fundo -->
+        <img src="assets/vitoria.png" alt="Dra. Vitória Cavalcante" class="hero-bg-photo">
+        <!-- Overlay gradiente: cobre o lado esquerdo para legibilidade do texto -->
+        <div class="hero-overlay"></div>
+        <div class="container hero-inner">
             <div class="hero-content">
                 <div class="badge-legal">
                     <span class="point"></span>
-                    Vitória Cavalcante dos Santos • OAB/CE 50.924
+                    Vitória Cavalcante dos Santos &bull; OAB/CE 50.924
                 </div>
                 
-                <h1 class="hero-title">
-                    Segurança para quem <span class="highlight">contrata</span>,<br>
-                    Justiça para quem <span class="highlight">trabalha</span>.
-                </h1>
-                
-                <p class="hero-description">
-                    Advocacia moderna, preventiva e focada na proteção patrimonial e conformidade trabalhista. Evite conflitos judiciais com contratos robustos e consultoria empresarial sob medida.
-                </p>
-                
+                <div class="hero-text-group">
+                    <h1 class="hero-title">
+                        Segurança para quem <span class="highlight">contrata</span>,<br>
+                        Justiça para quem <span class="highlight">trabalha</span>.
+                    </h1>
+
+                    <p class="hero-description">
+                        Ajudo trabalhadores de todo o Brasil a conquistarem os seus direitos. Proteção patrimonial e conformidade judicial através de contratos robustos e consultoria jurídica sob medida.
+                    </p>
+                </div>
+
                 <div class="hero-ctas">
-                    <a href="#calculadora" class="btn btn-primary" id="hero-calc-cta">Simular Direitos (Calculadora)</a>
-                    <a href="#diagnostico" class="btn btn-outline" id="hero-diag-cta">Fazer Diagnóstico Exclusivo</a>
-                </div>
-            </div>
-            
-            <div class="hero-visual">
-                <div class="geo-sculpture">
-                    <div class="geo-ring r1"></div>
-                    <div class="geo-ring r2"></div>
-                    <div class="geo-ring r3"></div>
-                    <div class="geo-logo-center">VC</div>
+                    <a href="https://wa.me/5585998635905?text=Ol%C3%A1%20Dra.%20Vit%C3%B3ria,%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" class="btn btn-hero-outline" id="hero-diag-cta">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 8.8 8.8 0 0 1-3-.5L3 21l1.5-6.5a8.8 8.8 0 0 1-.5-3A8.5 8.5 0 1 1 21 11.5z"></path><path d="M8.5 10.5c0 1.2 1.3 2.7 3 4s3 2 4 2c.6 0 1.2-.2 1.6-.6l.9-.9c.3-.3.4-.8.2-1.2l-.8-1.5c-.1-.3-.5-.4-.8-.3l-1.4.4c-.3.1-.6 0-.8-.2l-1.4-1.4c-.2-.2-.3-.5-.2-.8l.4-1.4c.1-.3 0-.7-.3-.8L11.9 8c-.4-.2-.9-.1-1.2.2l-.9.9c-.3.4-.5 1-.5 1.4z"></path></svg>
+                        <span>Falar no WhatsApp</span>
+                    </a>
+
+                    <a href="mailto:vitoriacavalcantesantosadv@gmail.com" class="btn btn-primary footer-mobile-email-btn" aria-label="Enviar email para Vitória Cavalcante">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c1.1 0 2-.9 2-2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        <span>Envie um email</span>
+                    </a>
+
+                    <a href="#calculadora" class="btn btn-primary" id="hero-calc-cta">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M8 7h8"></path><path d="M8 11h2"></path><path d="M12 11h2"></path><path d="M8 15h2"></path><path d="M12 15h2"></path></svg>
+                        <span>Calculadora de Direitos</span>
+                    </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- PAINEL DE TRUST / STATS -->
-    <div class="trust-panel">
-        <div class="container trust-grid">
-            <div class="trust-item">
-                <h3 id="stat-contracts">100%</h3>
-                <p>Contratos Blindados e Seguros</p>
+
+    <!-- POR QUE ME ESCOLHER - DIFERENCIAIS -->
+    <section class="why-choose" id="diferenciais">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Por que me escolher</span>
+                <h2 class="section-title">Diferenciais que fazem a diferença</h2>
+                <p class="section-desc">Mais do que representá-la juridicamente, meu objetivo é ser a sua parceira estratégica — antecipando problemas antes que eles cheguem até você.</p>
             </div>
-            <div class="trust-item">
-                <h3 id="stat-cases">Preventivo</h3>
-                <p>Foco em Evitar Conflitos Judiciais</p>
-            </div>
-            <div class="trust-item">
-                <h3 id="stat-hours">Personalizado</h3>
-                <p>Atendimento Direto com a Especialista</p>
+
+            <div class="why-choose-grid">
+                <!-- Diferencial 1 -->
+                <div class="why-card" id="diferencial-humanizado">
+                    <div class="why-card-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </div>
+                    <h3>Atendimento Humanizado</h3>
+                    <p>Cada caso é tratado com escuta ativa, atenção genuina e linguagem acessível. Você não é só um processo — é uma pessoa com uma história que merece ser ouvida e respeitada.</p>
+                </div>
+
+                <!-- Diferencial 2 -->
+                <div class="why-card" id="diferencial-resposta">
+                    <div class="why-card-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Resposta Ágil</h3>
+                    <p>Dúvidas urgentes não esperam. Com atendimento prioritário via WhatsApp, você recebe retorno rápido e objetivo. A agilidade é parte da qualidade do serviço jurídico.</p>
+                </div>
+
+                <!-- Diferencial 3 -->
+                <div class="why-card" id="diferencial-preventivo">
+                    <div class="why-card-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <h3>Foco Preventivo</h3>
+                    <p>Resolver conflitos é caro. Evitá-los é estratégico. Minha atuação antecipa riscos, blinda contratos e estrutura a sua empresa para crescer sem surpresas jurídicas.</p>
+                </div>
             </div>
         </div>
-    </div>
+    </section>
 
     <!-- ÁREAS DE ATUAÇÃO (ESPECIALIDADES) -->
     <section id="especialidades" class="alt-bg">
@@ -136,8 +234,26 @@
                         </svg>
                     </div>
                     <h3 class="card-title">Direito Trabalhista</h3>
-                    <p class="card-text">Proteção ativa e reativa nas relações de emprego. Soluções inovadoras no teletrabalho, contratações modernas e defesa rigorosa de direitos trabalhistas de forma ética.</p>
-                    <a href="https://wa.me/5585999999999?text=Ol%C3%A1%20Dra.%20Vit%C3%B3ria,%20gostaria%20de%20conversar%20sobre%20Direito%20Trabalhista." target="_blank" class="card-link" id="link-trabalhista">
+                    <p class="card-text">Proteção ativa e reativa nas relações de emprego. Defesa rigorosa e ética dos direitos de trabalhadores e empresas.</p>
+                    <ul class="specialty-bullets">
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Cálculo de rescisão e verbas em demissões</span>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Horas extras, adicionais e FGTS em atraso</span>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Vínculo PJ irregular ou trabalho sem carteira</span>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Assédio moral, burnout e rescisão indireta</span>
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/5585998635905?text=Ol%C3%A1%20Dra.%20Vit%C3%B3ria,%20gostaria%20de%20conversar%20sobre%20Direito%20Trabalhista." target="_blank" class="card-link" id="link-trabalhista">
                         Consultar Área 
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                     </a>
@@ -153,7 +269,21 @@
                     </div>
                     <h3 class="card-title">Direito Contratual</h3>
                     <p class="card-text">Redação e revisão minuciosa de acordos comerciais, parcerias, termos de uso e acordos de prestação de serviços. Segurança absoluta em contratos digitais e físicos.</p>
-                    <a href="https://wa.me/5585999999999?text=Ol%C3%A1%20Dra.%20Vit%C3%B3ria,%20gostaria%20de%20conversar%20sobre%20Contratos." target="_blank" class="card-link" id="link-contratual">
+                    <ul class="specialty-bullets">
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Contratos de prestação de serviços (blindagem PJ)</span>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Termos de Uso, Políticas de Privacidade e LGPD</span>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Acordos de Confidencialidade (NDA) e Parcerias</span>
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/5585998635905?text=Ol%C3%A1%20Dra.%20Vit%C3%B3ria,%20gostaria%20de%20conversar%20sobre%20Contratos." target="_blank" class="card-link" id="link-contratual">
                         Consultar Área
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                     </a>
@@ -169,13 +299,42 @@
                         </svg>
                     </div>
                     <h3 class="card-title">Consultoria Empresarial</h3>
-                    <p class="card-text">Assessoria preventiva focada em estruturar empresas, reduzir contingentes tributários e cíveis, desenhar políticas corporativas internas eficientes e manter governança íntegra.</p>
-                    <a href="https://wa.me/5585999999999?text=Ol%C3%A1%20Dra.%20Vit%C3%B3ria,%20gostaria%20de%20conversar%20sobre%20Consultoria%20Empresarial." target="_blank" class="card-link" id="link-empresarial">
+                    <p class="card-text">Assessoria preventiva focada em estruturar empresas, reduzir contingentes cíveis e trabalhistas, desenhar políticas internas e manter governança íntegra.</p>
+                    <ul class="specialty-bullets">
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Auditoria trabalhista para eliminar passivos ocultos</span>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Adequação de jornada, cargos e salários</span>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Defesa em fiscalizações trabalhistas (MTE e MPT)</span>
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/5585998635905?text=Ol%C3%A1%20Dra.%20Vit%C3%B3ria,%20gostaria%20de%20conversar%20sobre%20Consultoria%20Empresarial." target="_blank" class="card-link" id="link-empresarial">
                         Consultar Área
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                     </a>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- BANNER DE CTA INTERMEDIÁRIO 1 -->
+    <section class="intermediate-cta">
+        <div class="container">
+            <h3>Ficou com alguma dúvida sobre seu caso ou sua empresa?</h3>
+            <p>Seja para blindar seu negócio ou garantir seus legítimos direitos, nossa equipe está pronta para orientar você com ética e responsabilidade.</p>
+            <a href="https://wa.me/5585998635905?text=Ol%C3%A1%20Dra.%20Vit%C3%B3ria,%20gostaria%20de%20conversar%20sobre%20minha%20situa%C3%A7%C3%A3o%20jur%C3%ADdica." 
+               target="_blank" 
+               class="btn btn-whatsapp" 
+               id="cta-intermediario-1">
+               <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px;"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+               Falar com um Advogado no WhatsApp
+            </a>
         </div>
     </section>
 
@@ -327,106 +486,55 @@
         </div>
     </section>
 
-    <!-- DIAGNÓSTICO LEGAL INTELIGENTE (MULTI-STEP WIZARD) -->
-    <section id="diagnostico" class="alt-bg">
+
+    <!-- SEÇÃO: COMO FUNCIONA O ATENDIMENTO -->
+    <section id="como-funciona" class="alt-bg" style="border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
         <div class="container">
             <div class="section-header">
-                <span class="section-subtitle">Triagem Online</span>
-                <h2 class="section-title">Diagnóstico Jurídico Rápido</h2>
-                <p class="section-desc">Identifique vulnerabilidades contratuais ou necessidades preventivas na sua empresa ou relação laboral em menos de 1 minuto.</p>
+                <span class="section-subtitle">Passo a Passo</span>
+                <h2 class="section-title">Como Funciona a Análise do Seu Caso</h2>
+                <p class="section-desc">Quatro etapas simples para você entender seus direitos e obter segurança jurídica total.</p>
             </div>
             
-            <div class="wizard-box" id="wizard">
-                <div class="wizard-progress">
-                    <div class="wizard-progress-bar" id="wizard-bar"></div>
+            <div class="how-it-works-grid">
+                <!-- Passo 1 -->
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Simulação ou Triagem</h3>
+                    <p>Utilize nossa calculadora trabalhista ou entre em contato através do WhatsApp.</p>
                 </div>
                 
-                <div class="wizard-header">
-                    <span class="wizard-step-indicator" id="step-ind">Passo <span class="active-step" id="current-step-num">1</span> de 3</span>
-                    <span style="font-weight: 700; font-size: 0.85rem; color: var(--color-bronze); text-transform: uppercase;">Triagem Inteligente</span>
+                <!-- Passo 2 -->
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Conexão Segura</h3>
+                    <p>Compartilhe o seu calculo conosco para que possamos avaliar seu caso.</p>
                 </div>
                 
-                <div class="wizard-body">
-                    <!-- PASSO 1: PERFIL DO USUÁRIO -->
-                    <div class="wizard-panel active" id="step-panel-1">
-                        <h3 class="step-title">Qual é o seu perfil de atendimento?</h3>
-                        <p class="step-desc">Selecione a opção que melhor se enquadra na sua realidade atual.</p>
-                        
-                        <div class="options-layout">
-                            <div class="option-btn" onclick="selectWizardOption(1, 'empresa')">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
-                                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
-                                </svg>
-                                <span>Sou uma Empresa / Startup</span>
-                            </div>
-                            <div class="option-btn" onclick="selectWizardOption(1, 'fisica')">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-                                    <circle cx="12" cy="7" r="4"></circle>
-                                </svg>
-                                <span>Sou Pessoa Física / Trabalhador</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- PASSO 2: NECESSIDADE PRINCIPAL -->
-                    <div class="wizard-panel" id="step-panel-2">
-                        <h3 class="step-title">Qual é a sua necessidade imediata?</h3>
-                        <p class="step-desc">Indique a sua prioridade jurídica para formularmos um direcionamento preliminar.</p>
-                        
-                        <div class="options-layout" id="options-step-2">
-                            <!-- Será populado dinamicamente via JS com base no perfil escolhido no passo 1 -->
-                        </div>
-                    </div>
-                    
-                    <!-- PASSO 3: INFORMAÇÕES DE CONTATO -->
-                    <div class="wizard-panel" id="step-panel-3">
-                        <h3 class="step-title">Dados de Contato e Direcionamento</h3>
-                        <p class="step-desc">Preencha seus dados para receber o conselho preliminar na tela e desbloquear o WhatsApp.</p>
-                        
-                        <div style="display: flex; flex-direction: column; gap: 16px; max-width: 500px; margin: 0 auto;">
-                            <div>
-                                <label class="input-label" for="diag-name">Seu Nome Completo</label>
-                                <input type="text" id="diag-name" class="input-field" placeholder="Ex: Ruan Pereira">
-                            </div>
-                            <div>
-                                <label class="input-label" for="diag-whatsapp">Seu WhatsApp</label>
-                                <input type="tel" id="diag-whatsapp" class="input-field" placeholder="Ex: (85) 99999-9999">
-                            </div>
-                            <div>
-                                <label class="input-label" for="diag-email">Seu Melhor E-mail</label>
-                                <input type="email" id="diag-email" class="input-field" placeholder="Ex: ruan@email.com">
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- TELA FINAL: PRÉ-DIAGNÓSTICO -->
-                    <div class="wizard-panel" id="step-panel-final">
-                        <div style="text-align: center; max-width: 600px; margin: 0 auto;">
-                            <div style="width: 70px; height: 70px; border-radius: 50%; background: rgba(163,138,109,0.1); border: 2px solid var(--color-bronze); display: flex; align-items: center; justify-content: center; color: var(--color-bronze); margin: 0 auto 24px auto;">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
-                            </div>
-                            
-                            <h3 class="step-title" style="margin-bottom: 16px;">Triagem Concluída com Sucesso!</h3>
-                            
-                            <div style="background: var(--bg-sand); border: 1px solid var(--border-color); border-radius: 12px; padding: 24px; text-align: left; margin-bottom: 28px;">
-                                <span style="display: inline-block; padding: 4px 8px; background: rgba(163,138,109,0.15); color: var(--color-bronze-dark); font-size: 0.75rem; font-weight: 700; border-radius: 4px; margin-bottom: 12px; text-transform: uppercase;">Direcionamento Preliminar</span>
-                                <p id="diagnostic-output-text" style="font-size: 0.95rem; line-height: 1.6; color: var(--color-obsidian);"></p>
-                            </div>
-                            
-                            <button class="btn btn-whatsapp" id="btn-whatsapp-diag-cta" style="width: 100%; max-width: 400px; margin: 0 auto;">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px;"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-                                Iniciar Consulta Personalizada
-                            </button>
-                        </div>
-                    </div>
+                <!-- Passo 3 -->
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Análise de Cenário</h3>
+                    <p>A Dra. Vitória Cavalcante avaliará detalhadamente sua situação, seus documentos e a legislação aplicável.</p>
                 </div>
                 
-                <div class="wizard-footer" id="wizard-buttons">
-                    <button class="btn btn-outline" id="btn-prev" onclick="prevWizardStep()" style="visibility: hidden;">Voltar</button>
-                    <button class="btn btn-primary" id="btn-next" onclick="nextWizardStep()">Avançar</button>
+                <!-- Passo 4 -->
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3>Parecer e Direcionamento</h3>
+                    <p>Você recebe uma orientação jurídica clara, ética e transparente sobre quais são os melhores caminhos e seus direitos reais.</p>
                 </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 48px;">
+                <a href="https://wa.me/5585998635905?text=Ol%C3%A1%20Dra.%20Vit%C3%B3ria,%20gostaria%20de%20agendar%20uma%20an%C3%A1lise%20do%20meu%20caso." 
+                   target="_blank" 
+                   class="btn btn-whatsapp" 
+                   id="cta-como-funciona-whatsapp"
+                   style="max-width: 400px; margin: 0 auto;">
+                   <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px;"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                   Iniciar Minha Consulta no WhatsApp
+                </a>
             </div>
         </div>
     </section>
@@ -436,8 +544,8 @@
         <div class="container about-grid">
             <div class="about-image-wrapper">
                 <div class="about-image-container">
-                    <!-- Foto da advogada apontando para assets/vitoria.png com fallback limpo -->
-                    <img src="assets/vitoria.png" alt="Dra. Vitória Cavalcante" class="about-img-placeholder" id="about-photo" onerror="this.style.display='none'; document.getElementById('photo-fallback').style.display='flex';">
+                    <!-- Foto da advogada apontando para assets/vitoria2.png com fallback limpo -->
+                    <img src="assets/vitoria2.png" alt="Dra. Vitória Cavalcante" class="about-img-placeholder" id="about-photo" onerror="this.style.display='none'; document.getElementById('photo-fallback').style.display='flex';">
                     
                     <!-- Fallback SVG Caso a foto real não esteja na pasta de assets -->
                     <div class="about-img-fallback" id="photo-fallback" style="display: none;">
@@ -458,7 +566,7 @@
             
             <div class="about-details">
                 <span class="section-subtitle">A Especialista</span>
-                <h2>Vitória Cavalcante dos Santos</h2>
+                <h2>Vitória Cavalcante</h2>
                 
                 <p class="presentation-quote">
                     "Prazer, eu sou Vitória Cavalcante, sua advogada trabalhista. Meu foco é trazer segurança para quem contrata e justiça para quem trabalha."
@@ -473,86 +581,126 @@
                 </p>
                 
                 <div style="margin-top: 32px;">
-                    <a href="https://wa.me/5585999999999?text=Ol%C3%A1%20Dra.%20Vit%C3%B3ria,%20gostaria%20de%20agendar%20uma%20conversa." target="_blank" class="btn btn-whatsapp" id="about-whatsapp-cta">
+                    <a href="https://wa.me/5585998635905?text=Ol%C3%A1%20Dra.%20Vit%C3%B3ria,%20gostaria%20de%20agendar%20uma%20conversa." target="_blank" class="btn btn-whatsapp" id="about-whatsapp-cta">
                         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px;"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-                        Agendar conversa no WhatsApp
+                        Falar com a Dra. Vitória
                     </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- FAQ SECTION (ACORDEÃO DÚVIDAS) -->
-    <section id="faq" class="alt-bg">
+    <!-- FAQ SEÇÃO REFORMULADA COM PERGUNTAS FREQUENTES DO PÚBLICO -->
+    <section id="faq" class="faq-section">
         <div class="container">
             <div class="section-header">
                 <span class="section-subtitle">Dúvidas Frequentes</span>
-                <h2 class="section-title">Esclarecimentos Rápidos</h2>
-                <p class="section-desc">Entenda alguns dos conceitos jurídicos trabalhistas e de consultoria preventiva mais comuns.</p>
+                <h2 class="section-title">Perguntas que todo mundo faz</h2>
+                <p class="section-desc">Respostas claras e diretas para as dúvidas mais comuns sobre direitos trabalhistas, contratos e consultoria jurídica.</p>
             </div>
-            
-            <div class="faq-container">
-                <!-- FAQ 1 -->
-                <div class="faq-card" onclick="toggleFaqCard(this)">
-                    <div class="faq-head">
-                        <span>Como a advocacia preventiva pode ajudar a minha empresa?</span>
-                        <span class="faq-icon-toggle">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+
+            <ul class="faq-list" id="faq-list">
+                <li class="faq-item" id="faq-1">
+                    <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+                        Posso ser demitido sem justa causa a qualquer momento?
+                        <span class="faq-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
                         </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Sim. A CLT permite ao empregador encerrar o contrato sem motivar a decisão. Porém, isso não significa que o trabalhador sai de mãos vazias: a empresa é obrigada a pagar aviso prévio, 13º proporcional, férias + 1/3, saque do FGTS e a multa de 40% sobre o saldo do FGTS. Descumprir qualquer dessas verbas gera processo trabalhista.</p>
+                        </div>
                     </div>
-                    <div class="faq-body">
-                        <p>A advocacia trabalhista e empresarial preventiva atua na identificação antecipada de passivos e na correção de rotinas empresariais falhas. Por meio de contratos de trabalho bem elaborados, adequação de jornada, termos de confidencialidade e auditorias internas, mitigamos em até 80% as chances de a empresa sofrer condenações em processos trabalhistas futuros.</p>
-                    </div>
-                </div>
-                
-                <!-- FAQ 2 -->
-                <div class="faq-card" onclick="toggleFaqCard(this)">
-                    <div class="faq-head">
-                        <span>O que deve ser pago ao trabalhador em uma demissão sem justa causa?</span>
-                        <span class="faq-icon-toggle">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </li>
+
+                <li class="faq-item" id="faq-2">
+                    <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+                        O que é o FGTS e quando tenho direito ao saque?
+                        <span class="faq-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
                         </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>O Fundo de Garantia por Tempo de Serviço (FGTS) é um depósito mensal de 8% do salário que o empregador realiza em conta vinculada ao trabalhador. Você tem direito ao saque em demissão sem justa causa (+ multa de 40%), aposentadoria, doença grave, financiamento imobiliário, entre outras hipóteses previstas em lei.</p>
+                        </div>
                     </div>
-                    <div class="faq-body">
-                        <p>No desligamento imotivado por iniciativa do empregador, o trabalhador tem direito a receber: saldo de salário (dias trabalhados), aviso prévio (trabalhado ou indenizado), 13º salário proporcional, férias proporcionais acrescidas de 1/3 constitucional, saque integral do FGTS acumulado e uma multa de 40% sobre o saldo total depositado no FGTS durante o contrato, além das guias para seguro-desemprego.</p>
-                    </div>
-                </div>
-                
-                <!-- FAQ 3 -->
-                <div class="faq-card" onclick="toggleFaqCard(this)">
-                    <div class="faq-head">
-                        <span>Quais são os principais riscos de contratos de prestação de serviços genéricos?</span>
-                        <span class="faq-icon-toggle">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </li>
+
+                <li class="faq-item" id="faq-3">
+                    <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+                        Minha empresa corre risco contratando como PJ?
+                        <span class="faq-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
                         </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Sim, se a relação na prática tiver subordinação, pessoalidade, habitualidade e remuneração, um juíz pode reconhecer vínculo empregatício mesmo com contrato PJ. A empresa passa a dever todo o histórico de FGTS, férias, 13º e encargos retroativamente. Um contrato PJ bem estruturado e uma auditoria periódica da relação eliminam esse risco.</p>
+                        </div>
                     </div>
-                    <div class="faq-body">
-                        <p>Contratos de prestação de serviços ou contratos de parceria sem especificidade correm um risco gravíssimo de descaracterização judicial. Se na prática o prestador de serviços pessoa física cumprir requisitos de subordinação, pessoalidade, onerosidade e habitualidade, o juiz do trabalho poderá declarar o vínculo empregatício CLT, obrigando a empresa a arcar com todos os encargos retroativos do contrato.</p>
-                    </div>
-                </div>
-                
-                <!-- FAQ 4 -->
-                <div class="faq-card" onclick="toggleFaqCard(this)">
-                    <div class="faq-head">
-                        <span>Como funciona a contratação de assessoria mensal (advocacia de partido)?</span>
-                        <span class="faq-icon-toggle">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </li>
+
+                <li class="faq-item" id="faq-4">
+                    <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+                        Trabalhei horas extras e não recebi. O que posso fazer?
+                        <span class="faq-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
                         </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>As horas extras não pagas configuram díbito trabalhista. Você pode acionar a Justiça do Trabalho para cobrar os valores retroativamente, com acréscimo de no mínimo 50% (horas comuns) ou 100% (feriados). É fundamental guardar comprovantes como prints de mensagens, e-mails, cartões-ponto e registros de saída tardia. O prazo prescricional é de 5 anos, com limite de 2 anos após a demissão.</p>
+                        </div>
                     </div>
-                    <div class="faq-body">
-                        <p>A assessoria mensal (fee mensal) consiste em disponibilizar suporte jurídico ilimitado ou com franquia de horas para a empresa. Isso cobre elaboração de contratos contínuos, pareceres em admissões e demissões estratégicas, notificações extrajudiciais, mediação de conflitos corporativos e acompanhamento de auditorias laborais por uma fração do valor de uma contratação isolada por demanda.</p>
+                </li>
+
+                <li class="faq-item" id="faq-5">
+                    <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+                        Quando é possível pedir a demissão por culpa do empregador (rescisão indireta)?
+                        <span class="faq-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>A rescisão indireta é o "justa causa do empregador". Ela ocorre quando a empresa descumpre gravíssimas obrigações contratuais: não pagar salários, submeter o trabalhador a assédio moral, exigir tarefas ilícitas ou humilhantes, descumprir normas de segurança e higiene, entre outras. O trabalhador encerra o contrato por iniciativa própria, mas com direito a todas as verbas de demissão sem justa causa.</p>
+                        </div>
                     </div>
-                </div>
+                </li>
+
+                <li class="faq-item" id="faq-6">
+                    <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+                        Qual é a diferença entre consulta jurídica e contratação de advogado?
+                        <span class="faq-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>A consulta jurídica é uma reunião pontual para analisar o seu caso e orientar sobre os melhores caminhos. A contratação de advogado envolve mandato formal, procuração e representação contratual ou judicial. Você pode começar com uma consulta, entender suas opções e depois decidir contratar. Entre em contato pelo WhatsApp para agendar.</p>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+
+            <div class="faq-cta">
+                <a href="https://wa.me/5585998635905?text=Ol%C3%A1%20Dra.%20Vit%C3%B3ria%2C%20tenho%20uma%20d%C3%BAvida%20que%20n%C3%A3o%20est%C3%A1%20no%20FAQ." target="_blank" class="btn btn-whatsapp" id="faq-whatsapp-cta">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:4px"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                    Minha dúvida não está aqui — falar pelo WhatsApp
+                </a>
             </div>
         </div>
     </section>
+
 
     <!-- FOOTER -->
     <footer>
         <div class="container footer-columns">
             <div class="footer-brand">
-                <a href="#" class="logo">
-                    Vitória<span>Cavalcante</span>
+                <a href="#" class="logo" id="footer-logo">
+                    <img src="assets/logo.png" alt="Vitória Cavalcante Advocacia" class="logo-img-footer">
                 </a>
                 <p class="footer-bio">
                     Advocacia moderna focada em conformidade legal, segurança empresarial estratégica e justiça nas relações de trabalho.
@@ -561,7 +709,10 @@
                     <a href="https://www.instagram.com/vitoriacavalcante.adv/" target="_blank" class="social-icon-btn" aria-label="Acessar Instagram Oficial">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
                     </a>
-                    <a href="https://wa.me/5585999999999" target="_blank" class="social-icon-btn" aria-label="Chamar no WhatsApp">
+                    <a href="mailto:vitoriacavalcantesantosadv@gmail.com" class="social-icon-btn" aria-label="Enviar email para Vitória Cavalcante">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    </a>
+                    <a href="https://wa.me/5585998635905" target="_blank" class="social-icon-btn" aria-label="Chamar no WhatsApp">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
                     </a>
                 </div>
@@ -573,7 +724,7 @@
                     <li><a href="#hero">Início</a></li>
                     <li><a href="#especialidades">Áreas de Atuação</a></li>
                     <li><a href="#calculadora">Calculadora Trabalhista</a></li>
-                    <li><a href="#diagnostico">Diagnóstico Rápido</a></li>
+                    <li><a href="#como-funciona">Como Funciona</a></li>
                     <li><a href="#sobre">A Especialista</a></li>
                     <li><a href="#faq">Dúvidas Frequentes</a></li>
                 </ul>
@@ -584,11 +735,11 @@
                 <div class="footer-contact-info">
                     <div class="contact-row">
                         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                        <span>(85) 99999-9999</span>
+                        <span>(85) 99863-5905</span>
                     </div>
                     <div class="contact-row">
                         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                        <span>contato@vitoriacavalcante.adv.br</span>
+                        <span>vitoriacavalcantesantosadv@gmail.com</span>
                     </div>
                     <div class="contact-row">
                         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
@@ -603,6 +754,56 @@
             <span>Inscrição Profissional: <span class="footer-oab-info">OAB/CE 50.924</span></span>
         </div>
     </footer>
+
+    <!-- WIDGET FLUTUANTE DO WHATSAPP PREMIUM E INTERATIVO -->
+    <div class="whatsapp-widget-container" id="whatsapp-widget">
+        <!-- Balão de mensagem de introdução (surge após alguns segundos) -->
+        <div class="whatsapp-bubble" id="whatsapp-bubble">
+            <span class="bubble-close" onclick="closeWhatsappBubble(event)">&times;</span>
+            <div class="bubble-text">Olá! Precisa de ajuda jurídica? Fale diretamente comigo.</div>
+        </div>
+        
+        <!-- Janela de conversa (abre ao clicar no botão principal) -->
+        <div class="whatsapp-chat-box" id="whatsapp-chat-box">
+            <div class="chat-header">
+                <div class="chat-avatar-wrapper">
+                    <!-- Foto da advogada apontando para assets/vitoria.png com fallback SVG de OAB -->
+                    <img src="assets/vitoria.png" alt="Dra. Vitória Cavalcante" class="chat-avatar" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22%23a38a6d%22><circle cx=%2212%22 cy=%2212%22 r=%2212%22 fill=%22%23f5f2eb%22/><path d=%22M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z%22/></svg>'">
+                    <span class="status-dot"></span>
+                </div>
+                <div class="chat-header-info">
+                    <span class="chat-name">Dra. Vitória Cavalcante</span>
+                    <span class="chat-status">Online</span>
+                </div>
+                <button class="chat-close-btn" onclick="toggleWhatsappChat(event)" aria-label="Fechar chat">&times;</button>
+            </div>
+            <div class="chat-body">
+                <div class="chat-message received">
+                    <p>Olá! Como posso ajudar você hoje com seus direitos ou com a sua empresa?</p>
+                    <span class="message-time">Agora</span>
+                </div>
+            </div>
+            <div class="chat-footer">
+                <a href="https://wa.me/5585998635905?text=Ol%C3%A1%20Dra.%20Vit%C3%B3ria,%20gostaria%20de%20conversar%20sobre%20minha%20situa%C3%A7%C3%A3o%20jur%C3%ADdica." 
+                   target="_blank" 
+                   class="btn-whatsapp-chat" 
+                   onclick="recordWhatsappClick()">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 448 512" fill="currentColor" style="margin-right: 4px;">
+                        <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+                    </svg>
+                    Iniciar Conversa
+                </a>
+            </div>
+        </div>
+        
+        <!-- Botão flutuante trigger principal -->
+        <button class="whatsapp-btn-trigger" id="whatsapp-btn-trigger" onclick="toggleWhatsappChat(event)" aria-label="Abrir chat do WhatsApp">
+            <span class="notification-badge">1</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="whatsapp-icon">
+                <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+            </svg>
+        </button>
+    </div>
 
     <!-- Lógica de Controle Interativo -->
     <script src="script.js"></script>
